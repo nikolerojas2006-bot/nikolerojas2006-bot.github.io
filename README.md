@@ -1,3 +1,5 @@
+![Revisar HTML](https://github.com/nikolerojas2006-bot/nikolerojas2006-bot.github.io/actions/workflows/revisar.yml/badge.svg)
+
 # Portafolio de María Nikole Rojas Jiménez
 
 Portafolio personal de desarrollo de software, publicado con GitHub Pages.
@@ -20,5 +22,3 @@ img/           Imágenes y pantallazos de los proyectos
 ```
 
 Hecho con HTML, CSS y JavaScript. El sitio se actualiza cada vez que agrego un proyecto nuevo.
-
-![Revisar HTML](https://github.com/nikolerojas2006-bot/nikolerojas2006-bot.github.io/actions/workflows/revisar.yml/badge.svg)
