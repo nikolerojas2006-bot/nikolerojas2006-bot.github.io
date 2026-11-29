@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>María Nikole Rojas Jiménez | Aprendiz de Análisis y Desarrollo de Software</title>
+  <meta name="description" content="Portafolio de María Nikole Rojas Jiménez, aprendiz SENA de Análisis y Desarrollo de Software: proyectos web con Next.js, React, FastAPI y MySQL.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Nunito+Sans:wght@400;600;700&family=Raleway:wght@700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="menu">
+    <a href="#inicio" class="logo">MNRJ</a>
+    <nav>
+      <a href="#sobre-mi">Sobre mí</a>
+      <a href="#proyectos">Proyecto</a>
+      <a href="#habilidades">Habilidades</a>
+      <a href="#educacion">Educación</a>
+      <a href="#contacto">Contacto</a>
+      <button id="tema" type="button" aria-label="Activar modo oscuro">☾</button>
+    </nav>
+  </header>
+
+  <main>
+    <div class="banda" id="inicio">
+      <div class="portada">
+        <div class="foto"><img src="img/foto.jpg" alt="Retrato de María Nikole Rojas Jiménez"></div>
+        <div>
+          <h1>María Nikole Rojas Jiménez</h1>
+          <p class="rol">Aprendiz de Análisis y Desarrollo de Software</p>
+          <p class="frase">Construyo aplicaciones web con Next.js, React y FastAPI, y me gusta convertir necesidades reales en software que la gente usa.</p>
+          <div class="botones">
+            <a href="#proyectos" class="boton">Ver mi proyecto</a>
+            <a href="hoja-de-vida.pdf" class="boton boton-secundario" target="_blank" rel="noopener">Descargar hoja de vida</a>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <section id="sobre-mi">
+      <h2>Sobre mí</h2>
+      <p>Soy aprendiz del SENA en Tecnología en Análisis y Desarrollo de Software, con conocimientos en programación, desarrollo web y bases de datos. He participado en proyectos académicos con Python, JavaScript, React, Next.js y SQL. Me caracterizo por mi pensamiento lógico, mi responsabilidad y mi capacidad de aprender y trabajar en equipo. Busco realizar mi etapa productiva en una empresa del sector tecnológico, donde pueda aportar mis conocimientos y seguir creciendo.</p>
+      <div class="datos"><span>Español: nativo</span><span>Inglés: B1 (intermedio)</span><span>Etapa productiva desde febrero de 2027</span></div>
+    </section>
+
+    <section id="proyectos">
+      <h2>Proyecto</h2>
+      <article class="proyecto">
+        <h3>SeedWork: plataforma web para buscar el primer empleo</h3>
+        <div class="galeria">
+          <div class="tabs" role="group" aria-label="Elegir panel">
+            <button type="button" class="tab activo" data-grupo="bienvenida">Bienvenida</button>
+            <button type="button" class="tab" data-grupo="candidato">Candidato</button>
+            <button type="button" class="tab" data-grupo="empresa">Empresa</button>
+            <button type="button" class="tab" data-grupo="admin">Administrador</button>
+          </div>
+          <div class="carrusel">
+          <img src="img/bienvenida.webp" alt="Pantalla de bienvenida de SeedWork con los botones Iniciar sesión y Crear cuenta" data-grupo="bienvenida" class="activa">
+          <img src="img/candidato-inicio.webp" alt="Inicio del candidato con el estado de sus postulaciones" data-grupo="candidato">
+          <img src="img/candidato-perfil.webp" alt="Perfil del candidato con sus datos y preferencias laborales" data-grupo="candidato">
+          <img src="img/candidato-cv.webp" alt="Mi CV: editor de hoja de vida con plantillas Clásico, Moderno y Elegante" data-grupo="candidato">
+          <img src="img/candidato-consejos.webp" alt="Consejos de empleabilidad: cómo escribir el CV, preparar entrevistas y habilidades" data-grupo="candidato">
+          <img src="img/candidato-simulador.webp" alt="Simulador de entrevista con preguntas y retroalimentación con IA" data-grupo="candidato">
+          <img src="img/empresa-inicio.webp" alt="Inicio de la empresa con acciones rápidas y ofertas recientes" data-grupo="empresa">
+          <img src="img/empresa-perfil.webp" alt="Perfil de la empresa con su información, misión y visión" data-grupo="empresa">
+          <img src="img/empresa-ofertas.webp" alt="Mis ofertas: tabla de ofertas con estado, modalidad y postulaciones" data-grupo="empresa">
+          <img src="img/empresa-candidatos.webp" alt="Candidatos postulados con filtros por estado y opción de cambiar el estado" data-grupo="empresa">
+          <img src="img/admin-inicio.webp" alt="Panel de control del administrador con vacantes pendientes, activas y reportes" data-grupo="admin">
+          <img src="img/admin-usuarios.webp" alt="Gestión de usuarios: cuentas de candidatos y empresas" data-grupo="admin">
+          <img src="img/admin-vacantes.webp" alt="Moderación de vacantes publicadas por las empresas" data-grupo="admin">
+          <img src="img/admin-reportes.webp" alt="Reportes y moderación de casos reportados" data-grupo="admin">
+          <button class="flecha anterior" type="button" aria-label="Imagen anterior">‹</button>
+          <button class="flecha siguiente" type="button" aria-label="Imagen siguiente">›</button>
+          </div>
+          <p class="pie-imagen" id="pie-imagen" aria-live="polite"></p>
+        </div>
+        <div class="info">
+          <div class="texto">
+            <p><strong>Problema:</strong> quienes buscan su primer empleo no saben dónde postularse ni cómo prepararse, y las empresas pierden tiempo filtrando perfiles.</p>
+            <p><strong>Solución:</strong> una plataforma web con un panel para cada rol. El candidato arma su perfil y su CV, se postula y practica entrevistas con un simulador; la empresa publica ofertas y gestiona a los postulados; el administrador modera usuarios, vacantes y reportes.</p>
+            <p><strong>Mi parte:</strong> análisis de requerimientos, modelado de datos y documentación; desarrollo de interfaces con Next.js, React y Tailwind CSS; apoyo al backend con Python y FastAPI.</p>
+          </div>
+          <div class="lateral">
+            <div class="equipo"><strong>Equipo de tres desarrolladoras</strong>Viviana Laverde Gil, Linda Lucía Montiel Mestra y yo. Cada una implementó ideas y funciones nuevas para mejorar la experiencia de usuario.</div>
+            <ul class="etiquetas"><li>Next.js</li><li>React</li><li>Tailwind CSS</li><li>FastAPI</li><li>Python</li><li>MySQL</li></ul>
+            <div class="enlaces"><a href="https://github.com/Lucimontiel/SeedWork" target="_blank" rel="noopener">Código</a></div>
+          </div>
+        </div>
+      </article>
+    </section>
+
+    <section id="habilidades">
+      <h2>Habilidades</h2>
+      <div class="grupo"><h3>Programación</h3><ul class="etiquetas grandes"><li>Python</li><li>JavaScript</li><li>Java</li><li>PHP</li><li>C#</li></ul></div>
+      <div class="grupo"><h3>Desarrollo web</h3><ul class="etiquetas grandes"><li>HTML</li><li>CSS</li><li>React</li><li>Next.js</li><li>Tailwind CSS</li><li>FastAPI</li></ul></div>
+      <div class="grupo"><h3>Bases de datos</h3><ul class="etiquetas grandes"><li>MySQL</li><li>SQL Server</li><li>Consultas y manejo básico de datos</li></ul></div>
+      <div class="grupo"><h3>Herramientas</h3><ul class="etiquetas grandes"><li>Git</li><li>GitHub</li><li>Visual Studio Code</li><li>MySQL Workbench</li><li>NetBeans</li></ul></div>
+      <div class="grupo"><h3>Fortalezas</h3><ul class="etiquetas grandes"><li>Pensamiento lógico</li><li>Resolución de problemas</li><li>Adaptabilidad</li><li>Aprendizaje continuo</li><li>Responsabilidad</li><li>Trabajo en equipo</li><li>Comunicación asertiva</li></ul></div>
+    </section>
+
+    <section id="educacion">
+      <h2>Educación</h2>
+      <ol class="linea">
+        <li><h3>Bachiller académico</h3><p>Colegio La Presentación, Cartago · 28/06/2024</p></li>
+        <li><h3>Tecnología en Análisis y Desarrollo de Software</h3><p>SENA, Centro Tecnológico del Mobiliario · Formación lectiva: 19/05/2025 a 18/02/2027</p></li>
+        <li><h3>Etapa productiva</h3><p>19/02/2027 a 18/08/2027 · Busco una empresa del sector tecnológico</p></li>
+      </ol>
+    </section>
+
+    <section id="contacto">
+      <h2>Contacto</h2>
+      <p>¿Tienes una vacante de práctica o un proyecto? Escríbeme.</p>
+      <div class="contacto-lista">
+        <a href="mailto:nikolerojas2006@gmail.com">nikolerojas2006@gmail.com</a>
+        <a href="https://github.com/nikolerojas2006-bot" target="_blank" rel="noopener">GitHub</a>
+        <a href="tel:+573217523463">(57) 321 752 3463</a>
+      </div>
+    </section>
+  </main>
+
+  <footer><p>© <span id="anio"></span> María Nikole Rojas Jiménez</p></footer>
+  <script src="js/script.js"></script>
+</body>
+</html>
